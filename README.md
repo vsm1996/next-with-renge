@@ -26,8 +26,8 @@ Arbitrary numbers are technical debt. Pixel-pushing breaks down the moment a sec
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-username/renge-boilerplate.git
-cd renge-boilerplate
+git clone https://github.com/vsm1996/next-with-renge.git
+cd next-with-renge
 pnpm install
 pnpm dev
 ```
