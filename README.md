@@ -1,4 +1,4 @@
-# renge-boilerplate
+# next-with-renge
 
 **A Next.js starter pre-configured with the Renge design system.**
 
